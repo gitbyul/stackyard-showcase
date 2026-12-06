@@ -25,6 +25,18 @@ Stackyard is a **multi-tenant digital twin and design studio for 3PL warehouses 
 
 The UI is fully available in **English and Korean** (`/en/…`, `/ko/…`).
 
+### Screenshots
+
+All data shown is fictional demo data.
+
+| | |
+| --- | --- |
+| <img src="screenshots/01-landing.png" alt="Landing page" width="420"><br>Landing page | <img src="screenshots/02-dashboard.png" alt="Workspace overview (admin)" width="420"><br>Workspace overview (admin) |
+| <img src="screenshots/03-analysis.png" alt="Movement analysis: ABC classes and Pareto curve" width="420"><br>Movement analysis: ABC classes and Pareto curve | <img src="screenshots/04-studio.png" alt="Layout studio: 3D rack layout" width="420"><br>Layout studio: 3D rack layout |
+| <img src="screenshots/05-slotting.png" alt="Slotting result: travel per pick against the baseline" width="420"><br>Slotting result: travel per pick against the baseline | <img src="screenshots/06-process-map.png" alt="Process map with the critical path" width="420"><br>Process map with the critical path |
+| <img src="screenshots/07-facility.png" alt="Facility floor plan: outline, column grid, dock doors" width="420"><br>Facility floor plan: outline, column grid, dock doors | <img src="screenshots/08-contracts.png" alt="Shipper contracts and the zones they cover" width="420"><br>Shipper contracts and the zones they cover |
+| <img src="screenshots/09-shipper.png" alt="Shipper view: only their own contracts in force" width="420"><br>Shipper view: only their own contracts in force |   |
+
 ### Roles
 
 | Role | Can do |
